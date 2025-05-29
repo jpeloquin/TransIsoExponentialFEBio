@@ -45,7 +45,7 @@ public:
 	// tensor with major and minor symmetries.
 	tens4ds Tangent(FEMaterialPoint& pt) override;
 
-	bool UseSecantTangent() override { return true; }
+	bool UseSecantTangent() override { return false; }
 
 	// This (optional) function can be used to do one-time material initialization,
 	// including parameter validation.
