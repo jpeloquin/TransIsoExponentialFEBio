@@ -5,13 +5,13 @@
 // - a range specifier which defines the valid range of the parameter
 // - a string that defines the name of the parameter as it will appear in the input file.
 BEGIN_FECORE_CLASS(FETransIsoExponential, FEElasticMaterial)
-ADD_PARAMETER(m_α0, FE_RANGE_DONT_CARE(), "α0");
-ADD_PARAMETER(m_α1, FE_RANGE_DONT_CARE(), "α1");
-ADD_PARAMETER(m_α2, FE_RANGE_DONT_CARE(), "α2");
-ADD_PARAMETER(m_α3, FE_RANGE_DONT_CARE(), "α3");
-ADD_PARAMETER(m_α4, FE_RANGE_DONT_CARE(), "α4");
-ADD_PARAMETER(m_α5, FE_RANGE_DONT_CARE(), "α5");
-ADD_PARAMETER(m_α6, FE_RANGE_DONT_CARE(), "α6");
+ADD_PARAMETER(m_α0, FE_RANGE_DONT_CARE(), "a0");
+ADD_PARAMETER(m_α1, FE_RANGE_DONT_CARE(), "a1");
+ADD_PARAMETER(m_α2, FE_RANGE_DONT_CARE(), "a2");
+ADD_PARAMETER(m_α3, FE_RANGE_DONT_CARE(), "a3");
+ADD_PARAMETER(m_α4, FE_RANGE_DONT_CARE(), "a4");
+ADD_PARAMETER(m_α5, FE_RANGE_DONT_CARE(), "a5");
+ADD_PARAMETER(m_α6, FE_RANGE_DONT_CARE(), "a6");
 ADD_PROPERTY(m_fiber, "fiber");
 END_FECORE_CLASS();
 
