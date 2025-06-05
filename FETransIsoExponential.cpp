@@ -120,10 +120,10 @@ mat3ds FETransIsoExponential::Stress(FEMaterialPoint& mp)
     const double W5 = W * m_α7;
 
     // 2nd Piola–Kirchoff stress
-    const mat3ds pk2 =
+    const mat3ds pk2 = 2 * (
       (W1 + I1 * W2) * I - W2 * C
       + I3 * W3 * Cinv
-      + W4 * M0 + ((M0 * C) + (C * M0)).sym() * W5;
+      + W4 * M0 + ((M0 * C) + (C * M0)).sym() * W5);
     mat3ds s = (F * pk2 * F.transpose()).sym() / J;
 
     return s;
