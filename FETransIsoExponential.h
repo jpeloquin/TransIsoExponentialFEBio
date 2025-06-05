@@ -19,14 +19,15 @@ public:
 private:
 	// Material parameters
 	double m_α0{};
+	double m_β{};
 	double m_α1{};
-	double m_α2{};
 	double m_α3{};
 	double m_α4{};
 	double m_α5{};
 	double m_α6{};
 	// Derived parameters calculated in Init()
-	double	m_α7{}, m_β{};
+	double m_α2{};
+  double m_α7{};
 	// Orientation
 	FEVec3dValuator* m_fiber;
 

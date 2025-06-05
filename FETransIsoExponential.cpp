@@ -6,8 +6,8 @@
 // - a string that defines the name of the parameter as it will appear in the input file.
 BEGIN_FECORE_CLASS(FETransIsoExponential, FEElasticMaterial)
 ADD_PARAMETER(m_α0, FE_RANGE_DONT_CARE(), "a0");
+ADD_PARAMETER(m_β, FE_RANGE_DONT_CARE(), "beta");
 ADD_PARAMETER(m_α1, FE_RANGE_DONT_CARE(), "a1");
-ADD_PARAMETER(m_α2, FE_RANGE_DONT_CARE(), "a2");
 ADD_PARAMETER(m_α3, FE_RANGE_DONT_CARE(), "a3");
 ADD_PARAMETER(m_α4, FE_RANGE_DONT_CARE(), "a4");
 ADD_PARAMETER(m_α5, FE_RANGE_DONT_CARE(), "a5");
@@ -26,8 +26,8 @@ bool FETransIsoExponential::Init()
     // Don't forget the base class initialization first.
     if (FEElasticMaterial::Init() == false) return false;
 
+    m_α2 = 0.5*(m_β - m_α1);
     m_α7 = -0.5*m_α4;
-    m_β = m_α1 + 2*m_α2;
 
     return true;
 }
